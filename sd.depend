@@ -1,0 +1,7 @@
+# depslib dependency file v1.0
+1796203528 source:c:\users\kajus\desktop\sd\main.cpp
+	<iostream>
+	<vector>
+	<algorithm>
+	<queue>
+
